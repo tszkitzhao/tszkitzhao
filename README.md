@@ -1,14 +1,11 @@
 <div align="center">
 
-# Hi, I'm Nick 👋
-
-**Tsz Kit Zhao · 赵梓杰**
+# Hi, I'm Ni_ck 👋
 
 iOS developer · Founder of **ERBI Media** · Building **Cenvara**
 
-[![Website](https://img.shields.io/badge/Website-tszkitzhao.com-111111?style=for-the-badge&logo=safari&logoColor=white)](https://tszkitzhao.com)
+[![Website](https://img.shields.io/badge/Website-erbimedia.com-4F46E5?style=for-the-badge&logo=safari&logoColor=white)](https://erbimedia.com)
 [![X](https://img.shields.io/badge/X-@tszkitzhao-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/tszkitzhao)
-[![ERBI Media](https://img.shields.io/badge/ERBI_Media-erbimedia.com-4F46E5?style=for-the-badge)](https://erbimedia.com)
 
 </div>
 
@@ -19,7 +16,7 @@ iOS developer · Founder of **ERBI Media** · Building **Cenvara**
 | Project | What it is |
 |---|---|
 | 📱 **Cenvara** | iOS personal-finance & bookkeeping app |
-| 🤖 **Grok agents** | A team of AI bots — Atlas, Nox, Sterling, Orion — that handle school, email, finance and App Store work for me |
+| 🤖 **[Grok Bot Templates](https://github.com/tszkitzhao/grok-bot-templates)** | A team of 8 AI bots — email, school, finance, support, legal, calls, news and an HR bot that manages them |
 | 🎬 **ERBI Media** | Douyin media team, with its own support center, appeals system and [status page](https://status.erbimedia.com) |
 | ✂️ **谢尔比日记 / XEBRJ** | Video-edit creator on Douyin since 2022 |
 
@@ -36,4 +33,4 @@ iOS developer · Founder of **ERBI Media** · Building **Cenvara**
 
 ### 📫 Reach me
 
-support@us.erbimedia.com · [@tszkitzhao](https://x.com/tszkitzhao)
+[support@erbimedia.com](mailto:support@erbimedia.com) · [@tszkitzhao](https://x.com/tszkitzhao)
